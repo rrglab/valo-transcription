@@ -16,4 +16,4 @@ python transcribe.py --help
 
 For transcription, install the optional dependency: `python -m pip install faster-whisper`. Then run `python transcribe.py YOUR_APPLE_PODCAST_EPISODE_URL --language no` (replace the placeholder with an episode URL). Use `--download-only` to omit transcription. Catalog and audio retrieval require network access; the initial Whisper model download may also use the network. Inference runs locally on CPU. Use only media you have permission to download and process. Offline tests mock the catalog; they do not establish audio retrieval or transcription quality.
 
-AI agents: read AGENTS.md. MIT.
+AI agents: start with [AGENTS.md](AGENTS.md). MIT.
